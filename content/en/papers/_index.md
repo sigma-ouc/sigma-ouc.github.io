@@ -15,8 +15,8 @@ banner:
 ## 📚 2027
 
 C53. **[AAAI 2027]** <span style="color:rgb(0, 130, 196);">"**ETMamba: Event-Driven Time-Aware Mamba for Clinical Irregular Multivariate Time-Series Classification**"</span>  
-   Yanwei Yu, Shikun Yang, Chenlong Song, Dongliang Chen, Fanxu Min, Guanjie Zheng, Ning Wang, Wenkui Yu  
-   *The 41st Annual AAAI Conference on Artificial Intelligence* (**CCF A**)  
+   **Yanwei Yu***, Shikun Yang#, Chenlong Song#, Dongliang Chen, Fanxu Min, Guanjie Zheng, Ning Wang, Wenkui Yu  
+   *Proceedings of the 41st Annual AAAI Conference on Artificial Intelligence* (**CCF A**)  
    [📄 PDF](#) | [💻 Repository](#) | [📑 Cite](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=ETMamba%3A+Event-Driven+Time-Aware+Mamba+for+Clinical+Irregular+Multivariate+Time-Series+Classification&btnG=)
 
 C52. **[ICDE 2027]** <span style="color:rgb(0, 130, 196);">"**Env4Cast: Coupling Multi-Physics Processes and Multi-Scale Data Correlations for Environmental Spatiotemporal Forecasting**"</span>  
