@@ -14,19 +14,14 @@ banner:
 
 ## 📚 2027
 
-J53. **[JOS]** <span style="color:rgb(0, 130, 196);">"**可解释证据增强的连续时间动态图神经网络**"</span>  
-   **Yanwei Yu***, Yiming He#, Xiang Li#, Xianfeng Tang, Junyu Dong  
-   *软件学报*, (**CCF A**中文期刊)  
-   [📄 PDF](#) | [💻 Repository](#) | [📑 Cite](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=%E5%8F%AF%E8%A7%A3%E9%87%8A%E8%AF%81%E6%8D%AE%E5%A2%9E%E5%BC%BA%E7%9A%84%E8%BF%9E%E7%BB%AD%E6%97%B6%E9%97%B4%E5%8A%A8%E6%80%81%E5%9B%BE%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C&btnG=)
-
-J52. **[JOS]** <span style="color:rgb(0, 130, 196);">"**动态增强双图协同学习的多元时间序列预测网络**"</span>  
-   Yanwei Yu, Han Yan#, Xingyu Zhao#, **Dongliang Chen***, Lei Cao, **Junyu Dong***  
-   *软件学报*, (**CCF A**中文期刊)  
-   [📄 PDF](#) | [💻 Repository](#) | [📑 Cite](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=%E5%8A%A8%E6%80%81%E5%A2%9E%E5%BC%BA%E5%8F%8C%E5%9B%BE%E5%8D%8F%E5%90%8C%E5%AD%A6%E4%B9%A0%E7%9A%84%E5%A4%9A%E5%85%83%E6%97%B6%E9%97%B4%E5%BA%8F%E5%88%97%E9%A2%84%E6%B5%8B%E7%BD%91%E7%BB%9C&btnG=)
+C53. **[AAAI 2027]** <span style="color:rgb(0, 130, 196);">"**ETMamba: Event-Driven Time-Aware Mamba for Clinical Irregular Multivariate Time-Series Classification**"</span>  
+   Yanwei Yu, Shikun Yang, Chenlong Song, Dongliang Chen, Fanxu Min, Guanjie Zheng, Ning Wang, Wenkui Yu  
+   *The 41st Annual AAAI Conference on Artificial Intelligence* (**CCF A**)  
+   [📄 PDF](#) | [💻 Repository](#) | [📑 Cite](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=ETMamba%3A+Event-Driven+Time-Aware+Mamba+for+Clinical+Irregular+Multivariate+Time-Series+Classification&btnG=)
 
 C52. **[ICDE 2027]** <span style="color:rgb(0, 130, 196);">"**Env4Cast: Coupling Multi-Physics Processes and Multi-Scale Data Correlations for Environmental Spatiotemporal Forecasting**"</span>  
    Xingyu Zhao#, Dongliang Chen, Lei Zhou, Guoqing Chao, Lei Cao, Junyu Dong, **Yanwei Yu***  
-   *Proceedings of the 43rd IEEE International Conference on Data Engineering (ICDE 2027)* (**CCF A**)  
+   *Proceedings of the 43rd IEEE International Conference on Data Engineering* (**CCF A**)  
    [📄 PDF](#) | [💻 Repository](#) | [📑 Cite](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Env4Cast%3A+Coupling+Multi-Physics+Processes+and+Multi-Scale+Data+Correlations+for+Environmental+Spatiotemporal+Forecasting&btnG=)
 
 C51. **[SIGMOD 2027]** <span style="color:rgb(0, 130, 196);">"**FlowPipe: LLM-Enhanced Conditional Generative Flow Networks for Data Preparation Pipeline Construction**"</span>     
@@ -34,21 +29,31 @@ C51. **[SIGMOD 2027]** <span style="color:rgb(0, 130, 196);">"**FlowPipe: LLM-En
    *Proceedings of the ACM on Management of Data* (**CCF A**)       
    [📄 PDF](https://arxiv.org/abs/2606.24679) | [💻 Repository](https://github.com/KunyuNi/FlowPipe) | [📑 Cite](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=FlowPipe%3A+LLM-Enhanced+Conditional+Generative+Flow+Networks+for+Data+Preparation+Pipeline+Construction&btnG=)
 
+J53. **[JOS]** <span style="color:rgb(0, 130, 196);">"**可解释证据增强的连续时间动态图神经网络**"</span>  
+   **Yanwei Yu***, Yiming He#, Xiang Li#, Xianfeng Tang, Junyu Dong  
+   *软件学报*, (**CCF A** 中文期刊)  
+   [📄 PDF](#) | [💻 Repository](#) | [📑 Cite](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=%E5%8F%AF%E8%A7%A3%E9%87%8A%E8%AF%81%E6%8D%AE%E5%A2%9E%E5%BC%BA%E7%9A%84%E8%BF%9E%E7%BB%AD%E6%97%B6%E9%97%B4%E5%8A%A8%E6%80%81%E5%9B%BE%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C&btnG=)
+
+J52. **[JOS]** <span style="color:rgb(0, 130, 196);">"**动态增强双图协同学习的多元时间序列预测网络**"</span>  
+   **Yanwei Yu**, Han Yan#, Xingyu Zhao#, Dongliang Chen*, Lei Cao, Junyu Dong*  
+   *软件学报*, (**CCF A** 中文期刊)  
+   [📄 PDF](#) | [💻 Repository](#) | [📑 Cite](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=%E5%8A%A8%E6%80%81%E5%A2%9E%E5%BC%BA%E5%8F%8C%E5%9B%BE%E5%8D%8F%E5%90%8C%E5%AD%A6%E4%B9%A0%E7%9A%84%E5%A4%9A%E5%85%83%E6%97%B6%E9%97%B4%E5%BA%8F%E5%88%97%E9%A2%84%E6%B5%8B%E7%BD%91%E7%BB%9C&btnG=)
+
 ## 📚 2026
 
 J49. **[TMM]** <span style="color:rgb(0, 130, 196);">"**Mutual Protein-Molecule Hash Learning for Targeted Drug Virtual Screening**"</span>  
-   Yuan Cao#, Chenxu Wang, Weikang Gao, **Yanwei Yu***, Jie Gui, Jiming T. Kwok  
-   *IEEE Transactions on Multimedia*  
+   Yuan Cao, Chenxu Wang, Weikang Gao, **Yanwei Yu***, Jie Gui*, Jiming T. Kwok  
+   *IEEE Transactions on Multimedia* (**CCF A**)  
    [📄 PDF](https://ieeexplore.ieee.org/abstract/document/11685401) | [💻 Repository](#) | [📑 Cite](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Mutual+Protein-Molecule+Hash+Learning+for+Targeted+Drug+Virtual+Screening&btnG=)
 
 J50. **[TKDD]** <span style="color:rgb(0, 130, 196);">"**Efficient Discovery of Motif Transition Process for Large-Scale Temporal Graphs**"</span>  
-   Zhiyuan Zheng#, Jianpeng Qi, Jiantao Li, Guoqing Chao, Junyu Dong, **Yanwei Yu***  
-   *ACM Transactions on Knowledge Discovery from Data*  
+   Zhiyuan Zheng#, Jianpeng Qi, Jiantao Li#, Guoqing Chao, Junyu Dong, **Yanwei Yu***  
+   *ACM Transactions on Knowledge Discovery from Data* (**JCR Q1, CCF B**)  
    [📄 PDF](https://dl.acm.org/doi/full/10.1145/3840390) | [💻 Repository](https://github.com/zzy0311/PAMT) | [📑 Cite](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Efficient+Discovery+of+Motif+Transition+Process+for+Large-Scale+Temporal+Graphs&btnG=)
 
 J51. **[TKDE]** <span style="color:rgb(0, 130, 196);">"**Trajectory Data Management and Mining: A Survey From Deep Learning to the LLM Era**"</span>  
-   Wei Chen, Yuanshao Zhu, Yanchuan Chang, Kang Luo, Haomin Wen, Lei Li, Qingsong Wen, **Yanwei Yu***, Chao Chen, Kai Zheng, Yunjun Gao, Yu Zheng, Xiaofang Zhou, Yuxuan Liang  
-   *IEEE Transactions on Knowledge and Data Engineering, 38*(11), 7795–7814  
+   Wei Chen, Yuanshao Zhu, Yanchuan Chang, Kang Luo, Haomin Wen, Lei Li, Qingsong Wen, **Yanwei Yu**, Chao Chen, Kai Zheng, Yunjun Gao, Yu Zheng, Xiaofang Zhou, Yuxuan Liang  
+   *IEEE Transactions on Knowledge and Data Engineering* (**CCF A**)  
    [📄 PDF](https://ieeexplore.ieee.org/abstract/document/11631853) | [💻 Repository](#) | [📑 Cite](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=Trajectory+Data+Management+and+Mining%3A+A+Survey+From+Deep+Learning+to+the+LLM+Era&btnG=)
 
 C50. **[KDD 2026]** <span style="color:rgb(0, 130, 196);">"**Machine Learning for Depression Screening and Intervention: an Original Circadian Rhythm Score-based Methodology**"</span>     
@@ -220,7 +225,7 @@ J34. **[VLDBJ]** <span style="color:rgb(0, 130, 196);">"**Efficiently Counting F
 
 J33. **[软件学报]** <span style="color:rgb(0, 130, 196);">"**面向节点分类的多层异质图神经网络**"</span>              
    于朋健#, 李享#, 齐建鹏, **于彦伟***, 董军宇       
-   *软件学报*, (**CCF A**中文期刊)   
+   *软件学报*, (**CCF A** 中文期刊)   
    [📄 PDF](https://doi.org/10.13328/j.cnki.jos.007440) | [💻 Repository](#) | [📑 Cite](https://scholar.google.com/scholar?hl=en&as_sdt=0%2C5&q=%E9%9D%A2%E5%90%91%E8%8A%82%E7%82%B9%E5%88%86%E7%B1%BB%E7%9A%84%E5%A4%9A%E5%B1%82%E5%BC%82%E8%B4%A8%E5%9B%BE%E7%A5%9E%E7%BB%8F%E7%BD%91%E7%BB%9C&btnG=)
 
 C35. **[ICDE 2025]** <span style="color:rgb(0, 130, 196);">"**UMGAD: Unsupervised Multiplex Graph Anomaly Detection**"</span>       

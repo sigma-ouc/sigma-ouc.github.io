@@ -52,6 +52,7 @@
     // Publication figures supplied with paper-title filenames. Keyed by paper ID
     // so archive reordering cannot change the image assigned to a paper.
     const namedFigures = {
+      C53: '/images/publications/ETMamba Event-Driven Time-Aware Mamba forClinical Irregular Multivariate Time-SeriesClassification.png',
       C52: '/images/publications/Coupling Multi-Physics Processes and Multi-Scale Data Correlations for Environmental Spatiotemporal Forecasting.png',
       J53: '/images/publications/可解释证据增强的连续时间动态图神经网络.png',
       J52: '/images/publications/动态增强双图协同学习的多元时间序列预测网络.png',
