@@ -6,8 +6,11 @@ banner:
   image: ''
 ---
 
+
 <div class="sigma-news">
   <div class="sigma-news-list">
+    <article class="sigma-news-item"><time datetime="2026-12-11">2026年12月11日</time><p>一篇论文（于彦伟作为第一作者）被 AAAI 2027 接收！🎉🎉🎉</p></article>
+    <article class="sigma-news-item"><time datetime="2026-12-11">2026年12月11日</time><p>一篇论文（赵星宇作为第一作者）被 ICDE 2027 接收！🎉🎉🎉</p></article>
     <article class="sigma-news-item"><time datetime="2026-06-13">2026年6月13日</time><p>一篇论文（倪坤宇作为第一作者）被 SIGMOD 2027 接收！🎉🎉🎉</p></article>
     <article class="sigma-news-item"><time datetime="2026-05-17">2026年5月17日</time><p>一篇论文（连硕作为共同第一作者）被 KDD 2026 AI4Science Track 接收！🎉🎉🎉</p></article>
     <article class="sigma-news-item"><time datetime="2026-05-01">2026年5月1日</time><p>四篇论文（谷少轩、陈亮锟、朱晶晶和陈英杰作为第一作者）被 IJCAI 2026 接收！🎉🎉🎉</p></article>
