@@ -6,8 +6,11 @@ banner:
   image: ''
 ---
 
+
 <div class="sigma-news">
   <div class="sigma-news-list">
+    <article class="sigma-news-item"><time datetime="2026-12-11">11 Dec 2026</time><p>One paper (Shikun Yang as the first author) was accepted by AAAI 2027! 🎉🎉🎉</p></article>
+    <article class="sigma-news-item"><time datetime="2026-12-11">11 Dec 2026</time><p>One paper (Xingyu Zhao as the first author) was accepted by ICDE 2027! 🎉🎉🎉</p></article>
     <article class="sigma-news-item"><time datetime="2026-06-13">13 Jun 2026</time><p>One paper (Kunyu Ni as the first author) was accepted by SIGMOD 2027! 🎉🎉🎉</p></article>
     <article class="sigma-news-item"><time datetime="2026-05-17">17 May 2026</time><p>One paper (Shuo Lian as the co-first author) was accepted by the KDD 2026 AI4Science Track! 🎉🎉🎉</p></article>
     <article class="sigma-news-item"><time datetime="2026-05-01">01 May 2026</time><p>Four papers (Shaoxuan Gu, Liangkun Chen, Jingjing Zhu, and Yingjie Chen as first authors) were accepted by IJCAI 2026! 🎉🎉🎉</p></article>
